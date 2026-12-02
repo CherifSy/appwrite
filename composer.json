@@ -140,7 +140,7 @@
         "nyholm/psr7": "1.*",
         "open-telemetry/exporter-otlp": "1.*",
         "open-telemetry/sdk": "1.*",
-        "symfony/http-client": "7.*",
+        "symfony/http-client": "8.*",
         "open-runtimes/sdk-for-php": "^2.0",
         "utopia-php/schedule": "^0.3.0",
         "utopia-php/usage": "^0.16.4",
